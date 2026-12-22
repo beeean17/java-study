@@ -78,7 +78,7 @@
 | 경로 | 내용 |
 |---|---|
 | `src/sNN_주제/` | 단계별 연습 코드. 폴더 이름이 곧 패키지 이름 |
-| `algo/` | 코딩테스트 풀이. 규칙은 [algo/README.md](algo/README.md) |
+| `algo/` | 코딩테스트 풀이. 규칙은 [algo/README.md](https://github.com/beeean17/java-study/blob/main/algo/README.md) |
 | `docs/` | 정리 노트와 면접 질문. GitHub Pages로 공개 |
 | `scripts/compile.sh` | 전체 코드 컴파일 확인 |
 | `scripts/run.sh` | 클래스 하나를 컴파일해서 실행 |
