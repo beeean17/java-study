@@ -1,9 +1,0 @@
-title: Java Study
-description: 코딩테스트, 면접, 실무를 위한 Java 학습 기록
-theme: jekyll-theme-primer
-exclude:
-  - src
-  - algo
-  - out
-  - scripts
-  - "*.iml"

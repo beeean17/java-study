@@ -1,4 +1,4 @@
-package s00_oop;
+package practice.s00_oop;
 
 import java.util.HashSet;
 import java.util.List;
