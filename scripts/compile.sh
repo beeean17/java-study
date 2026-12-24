@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 out=$(mktemp -d "${TMPDIR:-/tmp}/java-study.XXXXXX")
 trap 'rm -rf "$out"' EXIT
 
-# src: 단계별 패키지라 한 번에 컴파일
+# src: study(예제)와 practice(실습)가 패키지로 나뉘어 있어 한 번에 컴파일
 find src -name '*.java' > "$out/sources.txt"
 if [ -s "$out/sources.txt" ]; then
   javac -encoding UTF-8 -Xlint:all -d "$out/src" @"$out/sources.txt"
